@@ -1,0 +1,9 @@
+{
+  "name": "Your Name",
+  "email": "you@example.com",
+  "target_countries": ["US", "CO", "ES"],
+  "remote_only": true,
+  "min_salary": 90000,
+  "currency": "USD",
+  "preferred_stack": ["python", "fastapi", "typescript", "react", "postgresql", "aws"]
+}
